@@ -64,7 +64,7 @@ jobs:
             IMG="out/target/product/${DEVICE}/boot.img"
           fi
           echo "Building for $PRODUCT -> $IMG"
-          lunch ${PRODUCT}-eng
+          lunch ${PRODUCT}-ap2a-eng
           mka "$IMG" 2>&1 | tee build.log
 
       - name: Collect output
