@@ -14,7 +14,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-22.04-4core
+    runs-on: ubuntu-22.04
     steps:
       - name: Install build dependencies and swap
         run: |
@@ -69,7 +69,7 @@ jobs:
           fi
           echo "Building for $PRODUCT -> $IMG"
           lunch ${PRODUCT}-ap2a-eng
-          mka "$IMG" 2>&1 | tee build.log
+          mka -j2 "$IMG" 2>&1 | tee build.log
 
       - name: Collect output
         id: out
