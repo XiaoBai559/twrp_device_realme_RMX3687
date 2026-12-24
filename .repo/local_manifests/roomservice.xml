@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github" fetch="https://github.com"/>
+  <project path="device/realme/RMX3687" name="YOUR_GITHUB_USER/twrp_device_realme_RMX3687"
+           remote="github" revision="main"/>
+</manifest>

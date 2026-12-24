@@ -1,0 +1,3 @@
+# Disable EOL conversion for all files: recovery ramdisk contains kernel
+# modules, ELF binaries and touch firmware that must stay byte-identical.
+* -text

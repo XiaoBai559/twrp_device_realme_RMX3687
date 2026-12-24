@@ -1,0 +1,18 @@
+# TWRP fstab for RMX3687 (realme 10 Pro+) - Android 15 / realme UI 6
+# Generated template: VERIFY every block path against stock first_stage_ramdisk/fstab.*!
+/metadata     ext4  /dev/block/by-name/metadata  flags=backup=1;display="metadata"
+/data         f2fs  /dev/block/by-name/userdata  flags=fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized,keydirectory=/metadata/vold/metadata_encryption,fsverity,fscompress
+/boot         emmc  /dev/block/by-name/boot      flags=backup=1;display="Boot";flashimg=1;slotselect
+/dtbo         emmc  /dev/block/by-name/dtbo      flags=backup=1;display="Dtbo";flashimg=1;slotselect
+/vbmeta       emmc  /dev/block/by-name/vbmeta    flags=backup=1;display="vbmeta";flashimg=1;slotselect
+/vbmeta_system emmc /dev/block/by-name/vbmeta_system flags=backup=1;display="vbmeta_system";flashimg=1;slotselect
+/vbmeta_vendor emmc /dev/block/by-name/vbmeta_vendor flags=backup=1;display="vbmeta_vendor";flashimg=1;slotselect
+/persist      ext4  /dev/block/by-name/persist   flags=backup=1;display="Persist"
+/nvram        emmc  /dev/block/by-name/nvram     flags=backup=1;display="NvRam";flashimg=1
+/tee1         emmc  /dev/block/by-name/tee1      flags=backup=1;display="Tee1";flashimg=1
+/tee2         emmc  /dev/block/by-name/tee2      flags=backup=1;display="Tee2";flashimg=1
+/proinfo      emmc  /dev/block/by-name/proinfo   flags=backup=1;display="Proinfo"
+/frp          emmc  /dev/block/by-name/frp       flags=display="FRP";backup=1
+/misc         emmc  /dev/block/by-name/misc      flags=display="misc";backup=1;flashimg=1
+/external_sd  auto  /dev/block/mmcblk0p1 /dev/block/mmcblk0 flags=display="External_SDcard";storage;wipeingui;removable;fsflags="utf8"
+/usb_otg      auto  /dev/block/sdd1 /dev/block/sdd flags=display="Usb_Otg";storage;wipeingui;removable;fsflags="utf8"

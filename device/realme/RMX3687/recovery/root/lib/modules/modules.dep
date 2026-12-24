@@ -1,0 +1,227 @@
+/lib/modules/device-apc-mt6877.ko: /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/device_info.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mt6577_auxadc.ko:
+/lib/modules/oplus_secure_guard_new.ko: /lib/modules/oplusboot.ko
+/lib/modules/sec.ko:
+/lib/modules/phy-mtk-tphy.ko:
+/lib/modules/mtk-pmic-keys.ko: /lib/modules/mtk-kpd.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/oplus22277_boe_nt37705_fhd_dsi_cmd.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_bsp_tp_syna_common.ko: /lib/modules/oplus_bsp_tp_common.ko /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/cache-parity.ko: /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-pmic-wrap.ko: /lib/modules/aee_aed.ko
+/lib/modules/mtk-smi.ko: /lib/modules/aee_aed.ko
+/lib/modules/panel-truly-ft8756-vdo.ko: /lib/modules/rt4831a_drv.ko /lib/modules/mtk_panel_ext.ko /lib/modules/leds-mtk.ko
+/lib/modules/device-apc-common.ko: /lib/modules/aee_aed.ko
+/lib/modules/aw8697.ko:
+/lib/modules/aee_hangdet.ko: /lib/modules/mrdump.ko
+/lib/modules/i2c-mt65xx.ko: /lib/modules/pinctrl-mtk-common-v2_debug.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/mtk_boot_common.ko
+/lib/modules/generic_debugfs.ko:
+/lib/modules/clk-mt6877-vde.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/ac144_p_7_a0012_cmd_panel.ko: /lib/modules/pmic_ldo_set_common.ko /lib/modules/DIO8018.ko /lib/modules/wl2868c.ko /lib/modules/fan53870.ko /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/rpmb-mtk.ko: /lib/modules/ufs-mediatek-mod.ko /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/ufs-oplus-dbg.ko /lib/modules/mcDrvModule.ko /lib/modules/blocktag.ko /lib/modules/device_info.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/aee_aed.ko
+/lib/modules/leds-mtk.ko:
+/lib/modules/rt5133-regulator.ko: /lib/modules/extdev_io_class.ko
+/lib/modules/mtu3.ko:
+/lib/modules/mmqos-common.ko: /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/mmprofile.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/spmi-mtk-pmif.ko: /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/pinctrl-mtk-v2.ko:
+/lib/modules/oplus_secure_common.ko:
+/lib/modules/buildvariant.ko:
+/lib/modules/clk-mt6877-apu.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/fan53870.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mtk_chg_type_det.ko: /lib/modules/oplus_chg.ko /lib/modules/adapter_class.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/mt6360_pmu_chg.ko /lib/modules/charger_class.ko /lib/modules/olc.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/test-kit.ko /lib/modules/kernel_fb.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/device_info.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/isee.ko: /lib/modules/bootprof.ko
+/lib/modules/mtk_iommu.ko: /lib/modules/mtk_iommu_util.ko /lib/modules/iommu_secure.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk_boot_common.ko:
+/lib/modules/oplus_mm_kevent.ko:
+/lib/modules/mtk-socinfo.ko:
+/lib/modules/oplus_bsp_tp_custom.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/monitor_hang.ko: /lib/modules/mrdump.ko
+/lib/modules/mtk-afe-external.ko:
+/lib/modules/oplus_storage_log.ko:
+/lib/modules/panel-alpha-jdi-nt36672c-cphy-vdo.ko: /lib/modules/mtk_panel_ext.ko
+/lib/modules/pwm-mtk-disp.ko:
+/lib/modules/emi-dummy.ko:
+/lib/modules/oplus_network_nfc_sn_ese.ko: /lib/modules/oplus_network_nfc_i2c.ko /lib/modules/mtk_boot_common.ko
+/lib/modules/mtk-mmc-dbg.ko: /lib/modules/blocktag.ko /lib/modules/pinctrl-mtk-common-v2_debug.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/mrdump.ko
+/lib/modules/clk-mt6877-ven.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clk-mt6877-msdc.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/wl2868c.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/oplus_ftm_mode.ko:
+/lib/modules/clk-fmeter-mt6877.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/pinctrl-mt6877.ko: /lib/modules/pinctrl-mtk-v2.ko
+/lib/modules/oplus_network_nfc_i2c.ko: /lib/modules/mtk_boot_common.ko
+/lib/modules/clk-mt6877-mfgcfg.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mt6315-regulator.ko:
+/lib/modules/mtk-dvfsrc-regulator.ko: /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clkbuf.ko: /lib/modules/spmi-mtk-pmif.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/mmqos_wrapper.ko: /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/mmprofile.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/cdt_integrity.ko:
+/lib/modules/industrialio-triggered-buffer.ko: /lib/modules/kfifo_buf.ko
+/lib/modules/mt6360-adc.ko: /lib/modules/industrialio-triggered-buffer.ko /lib/modules/kfifo_buf.ko
+/lib/modules/clk-mt6877-mm.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/oplusboot.ko:
+/lib/modules/mtk-kpd.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mt6359p_battery.ko: /lib/modules/pmic_lbat_service.ko /lib/modules/oplus_chg.ko /lib/modules/adapter_class.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/mt6360_pmu_chg.ko /lib/modules/charger_class.ko /lib/modules/olc.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/test-kit.ko /lib/modules/kernel_fb.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/device_info.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/aee_aed.ko
+/lib/modules/pinctrl-mtk-common-v2_debug.ko: /lib/modules/pinctrl-mtk-v2.ko
+/lib/modules/mtk_cpuhp.ko:
+/lib/modules/mtk_panel_ext.ko:
+/lib/modules/oplus_bsp_tp_tcm_S3910.ko: /lib/modules/oplus_bsp_tp_syna_common.ko /lib/modules/oplus_bsp_tp_common.ko /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/extcon-mtk-usb.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
+/lib/modules/pmic_lvsys_notify.ko:
+/lib/modules/clk-mt6877-mdp.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mmprofile.ko: /lib/modules/aee_aed.ko
+/lib/modules/kfifo_buf.ko:
+/lib/modules/mtk-spmi-pmic.ko:
+/lib/modules/emi.ko: /lib/modules/emi-mpu.ko /lib/modules/aee_aed.ko
+/lib/modules/reboot-mode.ko:
+/lib/modules/clk-mt6877.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mux_switch.ko:
+/lib/modules/oplus_bsp_proactive_compact.ko:
+/lib/modules/pmic_ldo_set_common.ko: /lib/modules/DIO8018.ko /lib/modules/wl2868c.ko /lib/modules/fan53870.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mtk-smi-dbg.ko: /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_custom.ko:
+/lib/modules/pd_dbg_info.ko:
+/lib/modules/devmpu.ko: /lib/modules/aee_aed.ko
+/lib/modules/oplus22629_tianma_ili7838a_t7_plus_fhd_dsi_cmd.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-scpsys-mt6877.ko: /lib/modules/mtk-scpsys.ko /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/ac138_p_3_a0004_cmd_panel.ko: /lib/modules/pmic_ldo_set_common.ko /lib/modules/DIO8018.ko /lib/modules/wl2868c.ko /lib/modules/fan53870.ko /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/panel-tianma-r66451-cmd-120hz.ko: /lib/modules/mtk_panel_ext.ko
+/lib/modules/oplus_bsp_mm_osvelte.ko:
+/lib/modules/rpmb.ko:
+/lib/modules/clk-mt6877-i2c.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clk-mt6877-img.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/leds-mtk-disp.ko: /lib/modules/rt4831a_drv.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/iommu_debug.ko: /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/tcpc_mt6360.ko: /lib/modules/charger_class.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
+/lib/modules/DIO8018.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mtk_wdt.ko:
+/lib/modules/pidmap.ko:
+/lib/modules/test-kit.ko: /lib/modules/pinctrl-mtk-v2.ko
+/lib/modules/panel-tianma-nt36672e-vdo-120hz-hfp.ko: /lib/modules/mtk_panel_ext.ko
+/lib/modules/oplus_boost_pool_mtk.ko: /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/adapter_class.ko:
+/lib/modules/syscon-reboot-mode.ko: /lib/modules/reboot-mode.ko
+/lib/modules/olc.ko:
+/lib/modules/kernel_fb.ko:
+/lib/modules/pmic_lbat_service.ko:
+/lib/modules/mtk_charger_algorithm_class.ko:
+/lib/modules/oplus_uprobe.ko: /lib/modules/oplus_storage_log.ko
+/lib/modules/oplus_wq_dynamic_priority.ko:
+/lib/modules/clk-mt6877-ipe.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-mmdebug-vcp-stub.ko:
+/lib/modules/aee_aed.ko:
+/lib/modules/teeperf.ko:
+/lib/modules/clkdbg-mt6877.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/spi-mt65xx.ko: /lib/modules/irq-dbg.ko
+/lib/modules/memory-amms.ko:
+/lib/modules/sdcardfs.ko:
+/lib/modules/mtk-uart-apdma.ko:
+/lib/modules/oplus22612_tianma_ili7838a_t7_plus_fhd_dsi_cmd.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/extdev_io_class.ko:
+/lib/modules/xhci-mtk-hcd-v2.ko:
+/lib/modules/mt6359p-regulator.ko:
+/lib/modules/ufs-oplus-dbg.ko: /lib/modules/device_info.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/sim_detect.ko:
+/lib/modules/mmqos-mt6877.ko: /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/mmprofile.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_bsp_tp_notify.ko:
+/lib/modules/st21nfc.ko:
+/lib/modules/log_store.ko:
+/lib/modules/timer-mediatek.ko:
+/lib/modules/oplus_bsp_fw_update.ko:
+/lib/modules/mediatek-drm.ko: /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/charger_class.ko:
+/lib/modules/mme.ko: /lib/modules/mrdump.ko
+/lib/modules/oplus_bsp_omrg.ko:
+/lib/modules/phy-mtk-ufs.ko:
+/lib/modules/ac144_p_3_a0004_cmd_panel.ko: /lib/modules/pmic_ldo_set_common.ko /lib/modules/DIO8018.ko /lib/modules/wl2868c.ko /lib/modules/fan53870.ko /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/panel-truly-td4330-cmd.ko: /lib/modules/rt4831a_drv.ko /lib/modules/mtk_panel_ext.ko /lib/modules/leds-mtk.ko
+/lib/modules/mtk-mmc-wp.ko:
+/lib/modules/sg.ko:
+/lib/modules/regulator-vibrator.ko:
+/lib/modules/mtk-icc-core.ko:
+/lib/modules/oplus_bsp_boot_projectinfo.ko: /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mt6360-dbg.ko: /lib/modules/generic_debugfs.ko /lib/modules/extdev_io_class.ko
+/lib/modules/mt6360-regulator.ko:
+/lib/modules/nvmem_mtk-devinfo.ko:
+/lib/modules/leds-mtk-pwm.ko: /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_bsp_tp_ft3681.ko: /lib/modules/oplus_bsp_tp_focal_common.ko /lib/modules/oplus_bsp_tp_common.ko /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/tcpc_class.ko: /lib/modules/pd_dbg_info.ko
+/lib/modules/clk-mt6877-scp_par.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-dvfsrc.ko: /lib/modules/mtk-scpsys.ko /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clk-common.ko: /lib/modules/aee_aed.ko
+/lib/modules/ufs-mediatek-mod.ko: /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/ufs-oplus-dbg.ko /lib/modules/blocktag.ko /lib/modules/device_info.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/aee_aed.ko
+/lib/modules/mt6360-core.ko:
+/lib/modules/mtk-scpsys.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mt6373-regulator.ko:
+/lib/modules/ufs-mediatek-dbg.ko: /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_gpio.ko:
+/lib/modules/iommu_secure.ko:
+/lib/modules/usb_meta.ko: /lib/modules/bootprof.ko
+/lib/modules/emi-mpu.ko: /lib/modules/aee_aed.ko
+/lib/modules/sec-rng.ko:
+/lib/modules/haptic_feedback.ko: /lib/modules/kernel_fb.ko
+/lib/modules/mtk_pd_adapter.ko: /lib/modules/adapter_class.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
+/lib/modules/mtk_printk_ctrl.ko:
+/lib/modules/oplus_bootargs.ko:
+/lib/modules/oplus_mm_kevent_fb.ko: /lib/modules/oplus_mm_kevent.ko
+/lib/modules/st54spi.ko:
+/lib/modules/oplus_nfc.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/system_heap.ko: /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/aee_rs.ko: /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mt6360_pmu_chg.ko: /lib/modules/charger_class.ko
+/lib/modules/clk-mt6877-audsys.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/irq-dbg.ko:
+/lib/modules/ac168_p_B_a0012_cmd_panel.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/8250_mtk.ko: /lib/modules/mtk-uart-apdma.ko
+/lib/modules/drm_dma_helper.ko:
+/lib/modules/mt6379-regulator.ko:
+/lib/modules/oplus_network_nfc_pn557_i2c.ko:
+/lib/modules/rt4831a_drv.ko: /lib/modules/leds-mtk.ko
+/lib/modules/oplus22612_tianma_ili7838a_fhd_dsi_cmd.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-mmc.ko: /lib/modules/cqhci.ko /lib/modules/rpmb-mtk.ko /lib/modules/ufs-mediatek-mod.ko /lib/modules/rpmb.ko /lib/modules/ufs-mediatek-dbg.ko /lib/modules/ufs-oplus-dbg.ko /lib/modules/mcDrvModule.ko /lib/modules/mtk-mmc-dbg.ko /lib/modules/blocktag.ko /lib/modules/pinctrl-mtk-common-v2_debug.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/device_info.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk_disp_notify.ko:
+/lib/modules/mtk_iommu_util.ko:
+/lib/modules/rt_pd_manager.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
+/lib/modules/rtc-mt6397.ko:
+/lib/modules/mtk-cmdq-drv-ext.ko: /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clkchk-mt6877.ko: /lib/modules/clk-common.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/cqhci.ko: /lib/modules/blocktag.ko /lib/modules/mrdump.ko
+/lib/modules/oplus_bsp_tri_key.ko: /lib/modules/olc.ko /lib/modules/kernel_fb.ko /lib/modules/mtk_disp_notify.ko
+/lib/modules/clk-mt6877-pg.ko: /lib/modules/clkchk-mt6877.ko /lib/modules/clk-common.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk_gpufreq_early_init.ko:
+/lib/modules/tcpci_late_sync.ko: /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko
+/lib/modules/mcDrvModule.ko:
+/lib/modules/mtk-mmdvfs.ko: /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/mmprofile.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-mml.ko: /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk_sync.ko:
+/lib/modules/oplus_chg.ko: /lib/modules/adapter_class.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/mt6360_pmu_chg.ko /lib/modules/charger_class.ko /lib/modules/olc.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/test-kit.ko /lib/modules/kernel_fb.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/device_info.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/pd-chk-mt6877.ko: /lib/modules/clkchk-mt6877.ko /lib/modules/clk-common.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/clk-mt6877-cam.ko: /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mt6397.ko:
+/lib/modules/mtk_pd_charging.ko: /lib/modules/oplus_chg.ko /lib/modules/adapter_class.ko /lib/modules/mtk_charger_algorithm_class.ko /lib/modules/mt6360_pmu_chg.ko /lib/modules/charger_class.ko /lib/modules/olc.ko /lib/modules/tcpc_class.ko /lib/modules/pd_dbg_info.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/test-kit.ko /lib/modules/kernel_fb.ko /lib/modules/pinctrl-mtk-v2.ko /lib/modules/device_info.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/bootprof.ko:
+/lib/modules/mtk_dramc.ko:
+/lib/modules/mtk-emi.ko: /lib/modules/mtk-dvfsrc.ko /lib/modules/mtk-scpsys.ko /lib/modules/clk-common.ko /lib/modules/aee_aed.ko
+/lib/modules/ac168_p_3_a0004_cmd_panel.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/mtk-mmdvfs-debug.ko: /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/mmprofile.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus_bsp_synaptics_tcm2.ko: /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mrdump.ko:
+/lib/modules/panel-nt36672a-rt4801-vdo.ko: /lib/modules/rt4831a_drv.ko /lib/modules/mtk_panel_ext.ko /lib/modules/leds-mtk.ko
+/lib/modules/iommu_test.ko:
+/lib/modules/ps5169.ko: /lib/modules/mux_switch.ko
+/lib/modules/blocktag.ko: /lib/modules/mrdump.ko
+/lib/modules/oplus_bsp_tp_focal_common.ko: /lib/modules/oplus_bsp_tp_common.ko /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/mt635x-auxadc.ko:
+/lib/modules/load_track.ko:
+/lib/modules/mtk_battery_manager.ko: /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/oplus_bsp_tp_common.ko: /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/cmdq_helper_inf.ko: /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/cmdq-platform-mt6877.ko: /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mrdump.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/oplus23687_samsung_ams667fk02_s6e8fc3_fhdp_dsi_vdo.ko: /lib/modules/device_info.ko /lib/modules/mediatek-drm.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/drm_display_helper.ko /lib/modules/cmdq_helper_inf.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_panel_ext.ko /lib/modules/drm_dma_helper.ko /lib/modules/mtk-afe-external.ko /lib/modules/mmqos-common.ko /lib/modules/mtk-mmdvfs-debug.ko /lib/modules/clk-common.ko /lib/modules/mtk-mmdebug-vcp-stub.ko /lib/modules/mtk-mmdvfs.ko /lib/modules/mtk-mmdvfs-ftrace.ko /lib/modules/mtk_dramc.ko /lib/modules/leds-mtk.ko /lib/modules/mtk_boot_common.ko /lib/modules/mtk-mml.ko /lib/modules/system_heap.ko /lib/modules/oplus_boost_pool_mtk.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/mtk_sync.ko /lib/modules/mtk-icc-core.ko /lib/modules/mtk-cmdq-drv-ext.ko /lib/modules/mtk-smi-dbg.ko /lib/modules/emi.ko /lib/modules/emi-mpu.ko /lib/modules/mtk-smi.ko /lib/modules/iommu_debug.ko /lib/modules/mmprofile.ko /lib/modules/irq-dbg.ko /lib/modules/mme.ko /lib/modules/mrdump.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/device-apc-common.ko /lib/modules/aee_aed.ko
+/lib/modules/haptic.ko: /lib/modules/haptic_feedback.ko /lib/modules/kernel_fb.ko
+/lib/modules/drm_display_helper.ko:
+/lib/modules/fusb304.ko: /lib/modules/mux_switch.ko
+/lib/modules/oplus_bsp_tp_ft3658u_spi.ko: /lib/modules/oplus_bsp_tp_focal_common.ko /lib/modules/oplus_bsp_tp_common.ko /lib/modules/oplus_bsp_tp_custom.ko /lib/modules/olc.ko /lib/modules/oplus_bsp_fw_update.ko /lib/modules/device_info.ko /lib/modules/oplus_bsp_tp_notify.ko /lib/modules/mtk_disp_notify.ko /lib/modules/mtk_boot_common.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko
+/lib/modules/uload_ind.ko: /lib/modules/load_track.ko
+/lib/modules/mtk-mmdvfs-ftrace.ko:

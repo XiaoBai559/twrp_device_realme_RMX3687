@@ -1,0 +1,79 @@
+name: Build TWRP for RMX3687
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Build target"
+        required: true
+        default: "vendorbootimage"
+        type: choice
+        options:
+          - vendorbootimage  # recovery is vendor_boot ramdisk fragment (RMX3687/ossi A15)
+          - bootimage        # recovery inside boot ramdisk
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y git-core gnupg flex bison build-essential zip curl \
+            zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev \
+            libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip \
+            python3 python3-pip lz4 ccache repo
+
+      - name: Init TWRP 14.1 minimal manifest (AOSP 14 base, supports Android 15 devices)
+        run: |
+          mkdir -p ~/twrp && cd ~/twrp
+          repo init -u https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp.git \
+            -b twrp-14.1 --depth=1
+          repo sync -j$(nproc) --force-sync --no-clone-bundle --no-tags || \
+          repo sync -j4 --force-sync --no-clone-bundle --no-tags
+
+      - name: Fetch device tree into AOSP tree
+        run: |
+          cd ~/twrp
+          mkdir -p device/realme/RMX3687
+          git clone --depth=1 https://github.com/${{ github.repository }} device/realme/RMX3687
+          # Optional extra device-specific repos (kernel prebuilts, common tree)
+          if [ -f device/realme/RMX3687/.repo/local_manifests/roomservice.xml ]; then
+            mkdir -p .repo/local_manifests
+            cp device/realme/RMX3687/.repo/local_manifests/roomservice.xml .repo/local_manifests/
+            repo sync -j4 --force-sync --no-clone-bundle
+          fi
+
+      - name: Build recovery image
+        run: |
+          cd ~/twrp
+          export ALLOW_MISSING_DEPENDENCIES=true
+          export USE_CCACHE=1
+          export CCACHE_DIR=~/.ccache
+          ccache -M 15G
+          . build/envsetup.sh
+          PRODUCT=$(grep -m1 '^PRODUCT_NAME :=' device/realme/RMX3687/*.mk device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}')
+          if [ -z "$PRODUCT" ]; then echo "PRODUCT_NAME not found"; exit 1; fi
+          lunch ${PRODUCT}-eng
+          mka ${{ inputs.target }} 2>&1 | tee build.log
+
+      - name: Collect output
+        id: out
+        run: |
+          PRODUCT=$(grep -m1 '^PRODUCT_NAME :=' ~/twrp/device/realme/RMX3687/*.mk ~/twrp/device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}')
+          echo "product=$PRODUCT" >> $GITHUB_OUTPUT
+          echo "device=${PRODUCT#twrp_}" >> $GITHUB_OUTPUT
+          cd ~/twrp/out/target/product/${PRODUCT#twrp_}
+          ls -lh
+          if [ "${{ inputs.target }}" = "vendorbootimage" ]; then
+            echo "file=vendor_boot.img" >> $GITHUB_OUTPUT
+          else
+            echo "file=boot.img" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: twrp-${{ steps.out.outputs.product }}-${{ inputs.target }}
+          path: ~/twrp/out/target/product/${{ steps.out.outputs.device }}/${{ steps.out.outputs.file }}
+          if-no-files-found: error
