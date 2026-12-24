@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Install build dependencies and add swap
         run: |
-          sudo dd if=/dev/zero of=/mnt/build_swap bs=1M count=6144 status=none
+          sudo dd if=/dev/zero of=/mnt/build_swap bs=1M count=2048 status=none
           sudo chmod 600 /mnt/build_swap
           sudo mkswap /mnt/build_swap
           sudo swapon /mnt/build_swap
