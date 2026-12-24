@@ -34,11 +34,15 @@ jobs:
 
       - name: Fetch device tree into AOSP tree
         run: |
-          cd ~/twrp
-          # Clone LAST so repo sync never removes this unmanaged project directory
-          mkdir -p device/realme/RMX3687
-          git clone --depth=1 https://github.com/${{ github.repository }} device/realme/RMX3687
-          ls -la device/realme/RMX3687
+          # This repo mirrors AOSP root layout (device/realme/RMX3687/...),
+          # so clone to a temp dir and copy only the device folder.
+          cd ~
+          rm -rf ~/device_tree_repo
+          git clone --depth=1 https://github.com/${{ github.repository }} ~/device_tree_repo
+          mkdir -p ~/twrp/device/realme
+          rm -rf ~/twrp/device/realme/RMX3687
+          cp -a ~/device_tree_repo/device/realme/RMX3687 ~/twrp/device/realme/RMX3687
+          ls -la ~/twrp/device/realme/RMX3687
 
       - name: Build recovery image
         run: |
@@ -53,17 +57,24 @@ jobs:
             PRODUCT=$(grep -h -m1 '^PRODUCT_NAME :=' device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}' | head -1)
           fi
           if [ -z "$PRODUCT" ]; then echo "PRODUCT_NAME not found"; exit 1; fi
-          echo "Building for $PRODUCT / ${{ inputs.target }}"
+          DEVICE=${PRODUCT#twrp_}
+          if [ "${{ inputs.target }}" = "vendorbootimage" ]; then
+            IMG="out/target/product/${DEVICE}/vendor_boot.img"
+          else
+            IMG="out/target/product/${DEVICE}/boot.img"
+          fi
+          echo "Building for $PRODUCT -> $IMG"
           lunch ${PRODUCT}-eng
-          mka ${{ inputs.target }} 2>&1 | tee build.log
+          mka "$IMG" 2>&1 | tee build.log
 
       - name: Collect output
         id: out
         run: |
           PRODUCT=$(grep -h -m1 '^PRODUCT_NAME :=' ~/twrp/device/realme/RMX3687/*.mk 2>/dev/null | awk '{print $3}' | head -1)
+          DEVICE=${PRODUCT#twrp_}
           echo "product=$PRODUCT" >> $GITHUB_OUTPUT
-          echo "device=${PRODUCT#twrp_}" >> $GITHUB_OUTPUT
-          cd ~/twrp/out/target/product/${PRODUCT#twrp_}
+          echo "device=$DEVICE" >> $GITHUB_OUTPUT
+          cd ~/twrp/out/target/product/$DEVICE
           ls -lh
           if [ "${{ inputs.target }}" = "vendorbootimage" ]; then
             echo "file=vendor_boot.img" >> $GITHUB_OUTPUT
