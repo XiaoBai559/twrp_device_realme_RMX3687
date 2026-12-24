@@ -16,8 +16,13 @@ jobs:
   build:
     runs-on: ubuntu-22.04
     steps:
-      - name: Install build dependencies
+      - name: Install build dependencies and add swap
         run: |
+          sudo dd if=/dev/zero of=/mnt/build_swap bs=1M count=6144 status=none
+          sudo chmod 600 /mnt/build_swap
+          sudo mkswap /mnt/build_swap
+          sudo swapon /mnt/build_swap
+          free -h
           sudo apt-get update
           sudo apt-get install -y git-core gnupg flex bison build-essential zip curl \
             zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev \
