@@ -35,14 +35,10 @@ jobs:
       - name: Fetch device tree into AOSP tree
         run: |
           cd ~/twrp
+          # Clone LAST so repo sync never removes this unmanaged project directory
           mkdir -p device/realme/RMX3687
           git clone --depth=1 https://github.com/${{ github.repository }} device/realme/RMX3687
-          # Optional extra device-specific repos (kernel prebuilts, common tree)
-          if [ -f device/realme/RMX3687/.repo/local_manifests/roomservice.xml ]; then
-            mkdir -p .repo/local_manifests
-            cp device/realme/RMX3687/.repo/local_manifests/roomservice.xml .repo/local_manifests/
-            repo sync -j4 --force-sync --no-clone-bundle
-          fi
+          ls -la device/realme/RMX3687
 
       - name: Build recovery image
         run: |
@@ -52,15 +48,19 @@ jobs:
           export CCACHE_DIR=~/.ccache
           ccache -M 15G
           . build/envsetup.sh
-          PRODUCT=$(grep -m1 '^PRODUCT_NAME :=' device/realme/RMX3687/*.mk device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}')
+          PRODUCT=$(grep -h -m1 '^PRODUCT_NAME :=' device/realme/RMX3687/*.mk 2>/dev/null | awk '{print $3}' | head -1)
+          if [ -z "$PRODUCT" ]; then
+            PRODUCT=$(grep -h -m1 '^PRODUCT_NAME :=' device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}' | head -1)
+          fi
           if [ -z "$PRODUCT" ]; then echo "PRODUCT_NAME not found"; exit 1; fi
+          echo "Building for $PRODUCT / ${{ inputs.target }}"
           lunch ${PRODUCT}-eng
           mka ${{ inputs.target }} 2>&1 | tee build.log
 
       - name: Collect output
         id: out
         run: |
-          PRODUCT=$(grep -m1 '^PRODUCT_NAME :=' ~/twrp/device/realme/RMX3687/*.mk ~/twrp/device/oplus/ossi/*.mk 2>/dev/null | awk '{print $3}')
+          PRODUCT=$(grep -h -m1 '^PRODUCT_NAME :=' ~/twrp/device/realme/RMX3687/*.mk 2>/dev/null | awk '{print $3}' | head -1)
           echo "product=$PRODUCT" >> $GITHUB_OUTPUT
           echo "device=${PRODUCT#twrp_}" >> $GITHUB_OUTPUT
           cd ~/twrp/out/target/product/${PRODUCT#twrp_}
