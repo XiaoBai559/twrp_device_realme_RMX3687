@@ -1,6 +1,9 @@
 # device.mk - RMX3687
 LOCAL_PATH := device/realme/RMX3687
 
+$(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
+
 PRODUCT_TARGET_VNDK_VERSION := 34
 PRODUCT_SHIPPING_API_LEVEL := 35
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
