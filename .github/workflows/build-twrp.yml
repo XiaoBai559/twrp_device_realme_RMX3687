@@ -16,13 +16,8 @@ jobs:
   build:
     runs-on: ubuntu-22.04
     steps:
-      - name: Install build dependencies and add swap
+      - name: Install build dependencies
         run: |
-          sudo dd if=/dev/zero of=/mnt/build_swap bs=1M count=2048 status=none
-          sudo chmod 600 /mnt/build_swap
-          sudo mkswap /mnt/build_swap
-          sudo swapon /mnt/build_swap
-          free -h
           sudo apt-get update
           sudo apt-get install -y git-core gnupg flex bison build-essential zip curl \
             zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev \
@@ -36,6 +31,16 @@ jobs:
             -b twrp-14.1 --depth=1
           repo sync -j$(nproc) --force-sync --no-clone-bundle --no-tags || \
           repo sync -j4 --force-sync --no-clone-bundle --no-tags
+
+      - name: Free disk (drop .repo git metadata, no longer needed for build)
+        run: |
+          cd ~/twrp
+          echo "=== disk before ==="
+          df -h / /mnt 2>/dev/null || df -h
+          du -sh .repo 2>/dev/null || true
+          rm -rf .repo
+          echo "=== disk after rm -rf .repo ==="
+          df -h / /mnt 2>/dev/null || df -h
 
       - name: Fetch device tree into AOSP tree
         run: |
