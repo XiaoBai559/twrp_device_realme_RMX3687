@@ -53,6 +53,7 @@ jobs:
         run: |
           cd ~/twrp
           export ALLOW_MISSING_DEPENDENCIES=true
+          export GOGC=30
           export USE_CCACHE=1
           export CCACHE_DIR=~/.ccache
           ccache -M 15G
