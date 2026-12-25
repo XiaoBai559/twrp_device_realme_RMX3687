@@ -76,8 +76,24 @@ jobs:
             IMG="out/target/product/${DEVICE}/boot.img"
           fi
           echo "Building for $PRODUCT -> $IMG"
+          echo "=== cgroup memory limit ==="
+          cat /sys/fs/cgroup/memory.max 2>/dev/null || cat /sys/fs/cgroup/memory/memory.limit_in_bytes 2>/dev/null || echo "no cgroup info"
+          free -h
+          ( for x in $(seq 1 800); do echo "t=$x"; cat /sys/fs/cgroup/memory.current 2>/dev/null; cat /sys/fs/cgroup/memory.peak 2>/dev/null; free -h | sed -n '2p'; sleep 5; done ) > /tmp/memmon.log 2>&1 &
+          MONPID=$!
           lunch ${PRODUCT}-ap2a-eng
           mka -j2 "$IMG" 2>&1 | tee build.log
+          RC=${PIPESTATUS[0]}
+          kill $MONPID 2>/dev/null || true
+          echo "=== mka exit code: $RC ==="
+          echo "=== memory monitor tail ==="
+          tail -40 /tmp/memmon.log
+          echo "=== dmesg OOM ==="
+          sudo dmesg 2>/dev/null | grep -iE "oom|killed process|out of memory" | tail -20 || echo "dmesg unavailable"
+          echo "=== soong log tail ==="
+          tail -30 out/soong/soong.log 2>/dev/null || echo "no soong.log"
+          df -h /
+          exit $RC
 
       - name: Collect output
         id: out
